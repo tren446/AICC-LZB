@@ -1,0 +1,14 @@
+[2026-12-02 18:26:50.904] [00005FB8] === Logging started ===
+[2026-12-02 18:26:50.906] [00005FB8] Executing: "C:\Program Files\dotnet\dotnet.exe" publish .\AICC-LZB.csproj -c Release --no-restore -p:OutputPath=.\build-smooth\ -p:PublishDir=.\publish-smooth\, PID: 24504, PPID: 26016
+[2026-12-02 18:26:50.906] [00005FB8] IsElevated: False
+[2026-12-02 18:26:50.906] [00005FB8] Is64BitProcess: True
+[2026-12-02 18:26:50.906] [00005FB8] RebootPending: False
+[2026-12-02 18:26:50.906] [00005FB8] ProcessorArchitecture: amd64
+[2026-12-02 18:26:50.906] [00005FB8] HostArchitecture: x64
+[2026-12-02 18:26:50.906] [00005FB8] SdkDirectory: 10.0.202
+[2026-12-02 18:26:50.906] [00005FB8] VerifySignatures: False
+[2026-12-02 18:26:50.906] [00005FB8] SDK feature band: 10.0.200
+[2026-12-02 18:26:51.432] [00005FB8] Shutting down
+[2026-12-02 18:26:51.432] [00005FB8] Shutdown completed.
+[2026-12-02 18:26:51.432] [00005FB8] Restart required: False
+[2026-12-02 18:26:51.432] [00005FB8] === Logging ended ===

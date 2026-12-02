@@ -1,0 +1,9 @@
+<Window x:Class="AiccLzb.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:local="clr-namespace:AiccLzb"
+        Title="AICC" Height="726" Width="1000"
+        MinHeight="524" MinWidth="720" WindowState="Normal"
+        Background="#111619" WindowStartupLocation="CenterScreen">
+    <local:AiccInstrument />
+</Window>

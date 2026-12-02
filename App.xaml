@@ -1,0 +1,13 @@
+<Application x:Class="AiccLzb.App"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             StartupUri="MainWindow.xaml">
+    <Application.Resources>
+        <SolidColorBrush x:Key="CabBackground" Color="#101619" />
+        <SolidColorBrush x:Key="PanelBackground" Color="#1A2428" />
+        <SolidColorBrush x:Key="SignalGreen" Color="#B9F36A" />
+        <SolidColorBrush x:Key="SignalAmber" Color="#FFC65C" />
+        <SolidColorBrush x:Key="MutedText" Color="#94A5A9" />
+        <BooleanToVisibilityConverter x:Key="BoolToVisibilityConverter" />
+    </Application.Resources>
+</Application>

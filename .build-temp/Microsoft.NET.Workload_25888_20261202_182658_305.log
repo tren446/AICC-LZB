@@ -1,0 +1,14 @@
+[2026-12-02 18:26:58.307] [00006520] === Logging started ===
+[2026-12-02 18:26:58.313] [00006520] Executing: "C:\Program Files\dotnet\dotnet.exe" publish .\AICC-LZB.csproj -c Release -p:OutputPath=.\build-smooth\ -p:PublishDir=.\publish-smooth\, PID: 25888, PPID: 21648
+[2026-12-02 18:26:58.315] [00006520] IsElevated: False
+[2026-12-02 18:26:58.315] [00006520] Is64BitProcess: True
+[2026-12-02 18:26:58.315] [00006520] RebootPending: False
+[2026-12-02 18:26:58.315] [00006520] ProcessorArchitecture: amd64
+[2026-12-02 18:26:58.315] [00006520] HostArchitecture: x64
+[2026-12-02 18:26:58.315] [00006520] SdkDirectory: 10.0.202
+[2026-12-02 18:26:58.315] [00006520] VerifySignatures: False
+[2026-12-02 18:26:58.315] [00006520] SDK feature band: 10.0.200
+[2026-12-02 18:27:12.973] [00006520] Shutting down
+[2026-12-02 18:27:12.973] [00006520] Shutdown completed.
+[2026-12-02 18:27:12.973] [00006520] Restart required: False
+[2026-12-02 18:27:12.973] [00006520] === Logging ended ===

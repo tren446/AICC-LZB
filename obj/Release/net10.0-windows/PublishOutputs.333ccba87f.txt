@@ -1,0 +1,5 @@
+C:\Users\diego_0sts7n4\Desktop\LZB-AICC\publish-smooth\AICC-LZB.exe
+C:\Users\diego_0sts7n4\Desktop\LZB-AICC\publish-smooth\AICC-LZB.dll
+C:\Users\diego_0sts7n4\Desktop\LZB-AICC\publish-smooth\AICC-LZB.deps.json
+C:\Users\diego_0sts7n4\Desktop\LZB-AICC\publish-smooth\AICC-LZB.runtimeconfig.json
+C:\Users\diego_0sts7n4\Desktop\LZB-AICC\publish-smooth\AICC-LZB.pdb

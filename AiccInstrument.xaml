@@ -1,0 +1,37 @@
+<UserControl x:Class="AiccLzb.AiccInstrument"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             Background="#111619">
+    <Viewbox Stretch="Uniform">
+        <Canvas x:Name="InstrumentCanvas" Width="1471" Height="1069" Background="#111619" ClipToBounds="True">
+            <Image Source="Resources/Sin_titulo.png" Width="1471" Height="1069" Stretch="Fill" />
+            <!-- Aguja amarilla con contrapeso y buje, basada en la referencia proporcionada. -->
+            <Canvas Width="420" Height="420" Canvas.Left="108" Canvas.Top="150" RenderTransformOrigin="0.5,0.5">
+                <Canvas.RenderTransform><RotateTransform x:Name="SpeedNeedleRotation" Angle="238" /></Canvas.RenderTransform>
+                <Path Data="M 207,187 L 208.5,53 Q 210,42 211.5,53 L 213,187 Z" Fill="#F5E32B" Stroke="#514B20" StrokeThickness="1.5" />
+                <Path Data="M 207,231 L 213,231 L 218,251 L 215,258 L 205,258 L 202,251 Z" Fill="#454951" Stroke="#979BA2" StrokeThickness="2" />
+                <Ellipse Canvas.Left="187" Canvas.Top="187" Width="46" Height="46" Fill="#181B21" Stroke="#8B9098" StrokeThickness="3" />
+                <Ellipse Canvas.Left="198" Canvas.Top="198" Width="24" Height="24" Fill="#262A31" Stroke="#555B64" StrokeThickness="1.5" />
+            </Canvas>
+            <!-- VSOLL: indicador triangular exterior; su punta queda hacia el interior de la esfera. -->
+            <Canvas Width="460" Height="460" Canvas.Left="88" Canvas.Top="130" RenderTransformOrigin="0.5,0.5" Visibility="{Binding IsPermittedSpeedAvailable, Converter={StaticResource BoolToVisibilityConverter}}">
+                <Canvas.RenderTransform><RotateTransform x:Name="PermittedSpeedRotation" Angle="238" /></Canvas.RenderTransform>
+                <Path Data="M 216,0 L 230,32 L 244,0 Z" Fill="#FF0000" Stroke="#FF0000" StrokeThickness="3" StrokeLineJoin="Round" />
+            </Canvas>
+            <Rectangle Canvas.Left="296" Canvas.Top="565" Width="117" Height="47" Fill="#070707" />
+            <TextBlock Canvas.Left="297" Canvas.Top="566" Width="115" Height="45" Text="{Binding TargetSpeedDigits}" Foreground="#FF3636" FontFamily="Consolas" FontSize="35" FontWeight="Bold" TextAlignment="Center" VerticalAlignment="Center" />
+            <!-- Distancia meta: barra activa de 0 a 2000 m; por encima aparece la distancia en km. -->
+            <Rectangle Canvas.Left="660" Canvas.Top="108" Width="108" Height="51" Fill="#050505" />
+            <TextBlock Canvas.Left="661" Canvas.Top="108" Width="105" Height="50" Text="{Binding TargetDistanceDigits}" Foreground="#FF3C36" FontFamily="Consolas" FontSize="32" FontWeight="Bold" TextAlignment="Center" VerticalAlignment="Center" />
+
+            <!-- Intensidad tomada del control AMMETER_ABS de la API local de cabina. -->
+            <Canvas Width="420" Height="420" Canvas.Left="954" Canvas.Top="150" RenderTransformOrigin="0.5,0.5">
+                <Canvas.RenderTransform><RotateTransform x:Name="MotorNeedleRotation" Angle="238" /></Canvas.RenderTransform>
+                <Path Data="M 207,187 L 208.5,53 Q 210,42 211.5,53 L 213,187 Z" Fill="#F5E32B" Stroke="#514B20" StrokeThickness="1.5" />
+                <Path Data="M 207,231 L 213,231 L 218,251 L 215,258 L 205,258 L 202,251 Z" Fill="#454951" Stroke="#979BA2" StrokeThickness="2" />
+                <Ellipse Canvas.Left="187" Canvas.Top="187" Width="46" Height="46" Fill="#181B21" Stroke="#8B9098" StrokeThickness="3" />
+                <Ellipse Canvas.Left="198" Canvas.Top="198" Width="24" Height="24" Fill="#262A31" Stroke="#555B64" StrokeThickness="1.5" />
+            </Canvas>
+        </Canvas>
+    </Viewbox>
+</UserControl>

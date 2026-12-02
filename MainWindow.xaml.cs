@@ -227,9 +227,10 @@ internal sealed class AiccViewModel : INotifyPropertyChanged
     public double DistanceBarFill => DistanceBarFraction(_targetDistanceM);
     public string PermittedSpeedDigits => Digits(_permittedSpeedKph, 3);
     public string TargetSpeedDigits => Digits(_targetSpeedKph, 3);
+    public bool IsTransmissionActive => _transmissionActive;
     public string TargetDistanceDigits => _targetDistanceM.HasValue && _targetDistanceM.Value >= 2000f
-        ? (_targetDistanceM.Value / 1000f).ToString("0.0", CultureInfo.InvariantCulture)
-        : "---";
+        ? $"{Math.Clamp((int)(_targetDistanceM.Value / 1000f), 0, 99):00}00"
+        : string.Empty;
 
     public Brush ConnectionBrush => ConnectionStatus.StartsWith("Conectado a Server.exe", StringComparison.Ordinal)
         ? Brushes.LawnGreen : Brushes.DarkOrange;
@@ -285,6 +286,7 @@ internal sealed class AiccViewModel : INotifyPropertyChanged
             case "asfa::akt::lzb":
                 _transmissionActive = value == "1";
                 AsfaLzbState = _transmissionActive ? "LZB" : "ASFA";
+                OnPropertyChanged(nameof(IsTransmissionActive));
                 OnPropertyChanged(nameof(TransmissionBackground));
                 OnPropertyChanged(nameof(TransmissionForeground));
                 break;

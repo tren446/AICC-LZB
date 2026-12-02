@@ -1,0 +1,5 @@
+C:\Users\diego_0sts7n4\Desktop\LZB-AICC\publish-gold\AICC-LZB.exe
+C:\Users\diego_0sts7n4\Desktop\LZB-AICC\publish-gold\AICC-LZB.dll
+C:\Users\diego_0sts7n4\Desktop\LZB-AICC\publish-gold\AICC-LZB.deps.json
+C:\Users\diego_0sts7n4\Desktop\LZB-AICC\publish-gold\AICC-LZB.runtimeconfig.json
+C:\Users\diego_0sts7n4\Desktop\LZB-AICC\publish-gold\AICC-LZB.pdb

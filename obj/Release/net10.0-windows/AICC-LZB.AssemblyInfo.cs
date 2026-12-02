@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("AICC-LZB")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Release")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+3c4e8c203b2983434ad42991564a870842a8223a")]
 [assembly: System.Reflection.AssemblyProductAttribute("AICC-LZB")]
 [assembly: System.Reflection.AssemblyTitleAttribute("AICC-LZB")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

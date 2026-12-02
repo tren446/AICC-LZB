@@ -1,0 +1,14 @@
+[2026-12-02 22:37:22.301] [00002A24] === Logging started ===
+[2026-12-02 22:37:22.306] [00002A24] Executing: "C:\Program Files\dotnet\dotnet.exe" publish .\AICC-LZB.csproj -c Release --no-restore -p:OutputPath=.\build-speedfont\ -p:PublishDir=.\publish-speedfont\, PID: 10788, PPID: 26936
+[2026-12-02 22:37:22.308] [00002A24] IsElevated: False
+[2026-12-02 22:37:22.308] [00002A24] Is64BitProcess: True
+[2026-12-02 22:37:22.308] [00002A24] RebootPending: False
+[2026-12-02 22:37:22.308] [00002A24] ProcessorArchitecture: amd64
+[2026-12-02 22:37:22.308] [00002A24] HostArchitecture: x64
+[2026-12-02 22:37:22.308] [00002A24] SdkDirectory: 10.0.202
+[2026-12-02 22:37:22.308] [00002A24] VerifySignatures: False
+[2026-12-02 22:37:22.308] [00002A24] SDK feature band: 10.0.200
+[2026-12-02 22:37:43.780] [00002A24] Shutting down
+[2026-12-02 22:37:43.780] [00002A24] Shutdown completed.
+[2026-12-02 22:37:43.780] [00002A24] Restart required: False
+[2026-12-02 22:37:43.780] [00002A24] === Logging ended ===

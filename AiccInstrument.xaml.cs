@@ -32,7 +32,7 @@ public partial class AiccInstrument : UserControl
             {
                 Width = 22,
                 Height = 10,
-                Fill = new SolidColorBrush(Color.FromRgb(35, 18, 22)),
+                Fill = new SolidColorBrush(Color.FromRgb(35, 27, 8)),
                 Opacity = 1,
                 IsHitTestVisible = false
             };
@@ -78,8 +78,8 @@ public partial class AiccInstrument : UserControl
         {
             var lit = index < litCount;
             _segments[index].Fill = lit
-                ? new SolidColorBrush(Color.FromRgb(255, 40, 62))
-                : new SolidColorBrush(Color.FromRgb(35, 18, 22));
+                ? new SolidColorBrush(Color.FromRgb(166, 128, 24))
+                : new SolidColorBrush(Color.FromRgb(35, 27, 8));
             _segments[index].Opacity = 1;
         }
     }

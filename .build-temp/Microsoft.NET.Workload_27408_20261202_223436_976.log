@@ -1,0 +1,14 @@
+[2026-12-02 22:34:36.980] [00006B10] === Logging started ===
+[2026-12-02 22:34:36.992] [00006B10] Executing: "C:\Program Files\dotnet\dotnet.exe" publish .\AICC-LZB.csproj -c Release --no-restore -p:OutputPath=.\build-gold\ -p:PublishDir=.\publish-gold\, PID: 27408, PPID: 27504
+[2026-12-02 22:34:36.994] [00006B10] IsElevated: False
+[2026-12-02 22:34:36.994] [00006B10] Is64BitProcess: True
+[2026-12-02 22:34:36.994] [00006B10] RebootPending: False
+[2026-12-02 22:34:36.994] [00006B10] ProcessorArchitecture: amd64
+[2026-12-02 22:34:36.994] [00006B10] HostArchitecture: x64
+[2026-12-02 22:34:36.994] [00006B10] SdkDirectory: 10.0.202
+[2026-12-02 22:34:36.994] [00006B10] VerifySignatures: False
+[2026-12-02 22:34:36.994] [00006B10] SDK feature band: 10.0.200
+[2026-12-02 22:34:51.323] [00006B10] Shutting down
+[2026-12-02 22:34:51.323] [00006B10] Shutdown completed.
+[2026-12-02 22:34:51.323] [00006B10] Restart required: False
+[2026-12-02 22:34:51.324] [00006B10] === Logging ended ===

@@ -22,3 +22,13 @@ C:\Users\diego_0sts7n4\Desktop\LZB-AICC\obj\Release\net10.0-windows\refint\AICC-
 C:\Users\diego_0sts7n4\Desktop\LZB-AICC\obj\Release\net10.0-windows\AICC-LZB.pdb
 C:\Users\diego_0sts7n4\Desktop\LZB-AICC\obj\Release\net10.0-windows\AICC-LZB.genruntimeconfig.cache
 C:\Users\diego_0sts7n4\Desktop\LZB-AICC\obj\Release\net10.0-windows\ref\AICC-LZB.dll
+C:\Users\diego_0sts7n4\Desktop\LZB-AICC\build-gold\AICC-LZB.exe
+C:\Users\diego_0sts7n4\Desktop\LZB-AICC\build-gold\AICC-LZB.deps.json
+C:\Users\diego_0sts7n4\Desktop\LZB-AICC\build-gold\AICC-LZB.runtimeconfig.json
+C:\Users\diego_0sts7n4\Desktop\LZB-AICC\build-gold\AICC-LZB.dll
+C:\Users\diego_0sts7n4\Desktop\LZB-AICC\build-gold\AICC-LZB.pdb
+C:\Users\diego_0sts7n4\Desktop\LZB-AICC\build-speedfont\AICC-LZB.exe
+C:\Users\diego_0sts7n4\Desktop\LZB-AICC\build-speedfont\AICC-LZB.deps.json
+C:\Users\diego_0sts7n4\Desktop\LZB-AICC\build-speedfont\AICC-LZB.runtimeconfig.json
+C:\Users\diego_0sts7n4\Desktop\LZB-AICC\build-speedfont\AICC-LZB.dll
+C:\Users\diego_0sts7n4\Desktop\LZB-AICC\build-speedfont\AICC-LZB.pdb
